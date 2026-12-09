@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Views\Controls\BasvuruYonetimPaneli.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\Controls\DestekTalepYonetimPaneli.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\Controls\KullaniciYonetimPaneli.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\Controls\LogoKutusu.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Views\Controls\MarkaKutusu.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Views\Controls\ModernMetinKutusu.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Views\Controls\OdemeTalepYonetimPaneli.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\Controls\PaketYonetimPaneli.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\Controls\RaporlarPaneli.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\FrmAdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmGiris.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmHesapDuzenle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmHesapOlustur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmKayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmKisiDetay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmMemberDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmPaketEkle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmPanelTaban.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmProfilFotoEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmSecim.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmSifreBelirle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmSifreDegistir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmSifreUnuttum.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmStaffDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FrmTrainerDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
